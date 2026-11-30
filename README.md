@@ -22,8 +22,7 @@ conference participants.
 
 - Location: **Room 25A**, Yucatán International Congress Center, Merida
 
-- Workshop Slides: Coming soon (will be linked here before the
-  workshop).
+- Workshop Slides: [PDF version](https://github.com/SunnyTseng/BirdNET-workshop/blob/master/slides/Analyzing%20audio%20with%20BirdNET%20in%20R.pdf?raw=true)
 
 ## What will be covered
 
