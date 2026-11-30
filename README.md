@@ -130,8 +130,8 @@ If you get no errors, you’re all set.
 ### 5. Install other helper packages
 
 ``` r
-install.packages(tidyverse)
-install.packages(here)
+install.packages("tidyverse")
+install.packages("here")
 ```
 
 ### 6. Download this repo to your local computer
